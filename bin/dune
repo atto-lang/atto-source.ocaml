@@ -1,3 +1,4 @@
 (executable
  (name main)
- (public_name attoc-ocaml))
+ (public_name attoc-ocaml)
+ (package atto-source-ocaml))

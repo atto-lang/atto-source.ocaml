@@ -30,7 +30,7 @@ This compiler is one of several independent `atto-source.*` implementations. Its
 
 ## Current status
 
-**Scaffold only.** The `attoc-ocaml` stub prints its version and **refuses every compilation request** with exit code 2 and an `ATTO-E-CAPABILITY-UNSUPPORTED` message on stderr, so nothing can mistake it for a working compiler. It has not been built locally or in CI yet: the toolchain was not available when this scaffold was written.
+**Scaffold only.** The `attoc-ocaml` stub prints its version and **refuses every compilation request** with exit code 2 and an `ATTO-E-CAPABILITY-UNSUPPORTED` message on stderr, so nothing can mistake it for a working compiler. Built and smoke-tested locally on macOS on 2026-12-25 with OCaml 5.5.2 + dune 3.25.0; CI runs the same build and smoke test on Ubuntu (`.github/workflows/ci.yml`).
 
 Capability state lives in [`atto-capabilities.json`](atto-capabilities.json): every feature is `not_executed`, certification `NOT_CERTIFIED`.
 
